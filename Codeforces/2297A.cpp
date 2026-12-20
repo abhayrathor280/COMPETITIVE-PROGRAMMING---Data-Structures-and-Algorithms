@@ -41,7 +41,7 @@ int main() {
                 ans+=g[i];
             }
             else{
-                ans= x*k;
+                ans= x;
                 if(k<i+2){
                     ll ind = k;
                     for(ll j =0;j<i+2-k;j++){
